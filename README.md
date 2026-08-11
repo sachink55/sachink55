@@ -8,4 +8,4 @@ Strong foundations in DSA, backend engineering and system design.
 
 Usually found somewhere between reading papers, writing code and figuring out why things are slow.
 
-[LinkedIn](www.linkedin.com/in/sachin-ky) · [Email](mailto:sachin.k@gmail.com)
+[Linkedn](https://www.linkedin.com/in/sachin-ky)&nbsp;&nbsp;&nbsp;&nbsp;[Email](mailto:sachin.kyy@gmail.com)
