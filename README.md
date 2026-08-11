@@ -6,6 +6,6 @@ Interested in ML systems, AI inference and the infrastructure that makes AI run 
 
 Strong foundations in DSA, backend engineering and system design.
 
-Usually found somewhere between reading papers, writing code, and figuring out why things are slow.
+Usually found somewhere between reading papers, writing code and figuring out why things are slow.
 
 [LinkedIn](www.linkedin.com/in/sachin-ky) · [Email](mailto:sachin.k@gmail.com)
